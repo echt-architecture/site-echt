@@ -152,6 +152,8 @@ main{overflow-x:clip}
 .contact button:hover{border-color:var(--paper)}
 .contact .more{font-size:.95rem;color:var(--line)}
 .contact .more a{color:var(--paper)}
+.contact .insta{display:inline-flex;align-items:center;gap:.5em;vertical-align:middle;text-decoration:none}
+.contact .insta span{text-decoration:underline;text-underline-offset:.2em}
 .foot{background:var(--ink);color:var(--soft);font-size:.8rem;border-top:1px solid #36312a}
 .foot .wrap{padding-block:18px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
 
@@ -479,7 +481,7 @@ dialog.lb::backdrop{background:var(--paper)}
     <h2>Contact</h2>
     <div class="lines">
       <div class="row"><span class="mail" id="mail">e.adam@echt-architecture.fr</span><button type="button" id="copy">Copier l’adresse</button></div>
-      <p class="more" style="margin:0">ECHT, Reims · <a href="https://www.instagram.com/echt_architecture/" target="_blank" rel="noopener">Instagram @echt_architecture</a></p>
+      <p class="more" style="margin:0">ECHT, Reims · <a class="insta" href="https://www.instagram.com/echt_architecture/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5h4l1.6-2.5h6.8L17 8.5h4v10.5H3z"/><circle cx="12" cy="13.5" r="3.4"/></svg><span>Instagram @echt_architecture</span></a></p>
     </div>
   </div>
 </section>
