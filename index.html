@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ECHT · Elodie Adam, architecte HMONP à Reims</title>
+<meta name="description" content="ECHT, agence d’architecture d’Elodie Adam, architecte HMONP à Reims. Maisons neuves, rénovations et design d’espace en Champagne et en Alsace.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ECHT · Elodie Adam, architecte HMONP à Reims">
+<meta property="og:description" content="ECHT, agence d’architecture d’Elodie Adam, architecte HMONP à Reims. Maisons neuves, rénovations et design d’espace en Champagne et en Alsace.">
+<meta property="og:image" content="img/p40-1.jpg">
+<meta property="og:locale" content="fr_FR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>
+/* Mise en page : fond blanc de planche d'architecte, texte en colonne fixe à gauche, images à droite ;
+   seule couleur, un rose layette posé en aplat derrière les traductions (texte noir dessus, pour rester lisible). */
+:root{
+  --paper:#ffffff;
+  --ink:#17140f;
+  --soft:#6d675e;
+  --line:#e3dfd6;
+  --tint:#f5f3ee;
+  --oxide:#17140f;
+  --rose:#d2dc3a;
+  --display:"Bricolage Grotesque","Arial Black","Helvetica Neue",Arial,sans-serif;
+  --text:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  --gut:max(20px, env(safe-area-inset-left, 0px));
+  --gut-r:max(20px, env(safe-area-inset-right, 0px));
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top, 0px) + 72px)}
+body{background:var(--paper);color:var(--ink);font-family:var(--text);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top, 0px);z-index:10;background:var(--paper)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--oxide);outline-offset:3px}
+.wrap{max-width:1320px;margin-inline:auto;padding-left:var(--gut);padding-right:var(--gut-r)}
+
+/* En-tête */
+.top{position:sticky;top:env(safe-area-inset-top, 0px);z-index:9;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:8px 32px;flex-wrap:wrap;padding-block:14px}
+.brand{font-family:var(--display);font-weight:800;font-size:1.15rem;letter-spacing:-.01em;text-decoration:none}
+.brand small{font-family:var(--text);font-weight:400;font-size:.8rem;color:var(--soft);margin-left:.6em;letter-spacing:0}
+.nav{display:flex;gap:4px 24px;flex-wrap:wrap;font-size:.9rem}
+.nav a{text-decoration:none;color:var(--soft);padding-block:2px}
+.nav a:hover{color:var(--ink)}
+
+/* Ouverture */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:end;padding-block:clamp(40px,7vw,96px) clamp(40px,6vw,80px)}
+.hero p.kicker{margin:0 0 1.2rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.hero h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,6.2vw,5.4rem);line-height:.95;letter-spacing:-.03em;text-wrap:balance}
+.hero .lede{margin:1.6rem 0 0;max-width:34ch;font-size:1.15rem;line-height:1.5}
+.hero .echt{margin:1.6rem 0 0;font-size:.95rem;color:var(--soft);max-width:44ch}
+.hero .echt span{color:var(--rose);font-weight:700;font-size:1.3em}
+.hero figure{margin:0}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+.hero figcaption{margin-top:.6rem;font-size:.8rem;color:var(--soft)}
+
+.intro .wrap{padding-block:clamp(72px,14vw,200px) clamp(64px,12vw,170px)}
+.intro h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(5rem,19vw,16rem);line-height:.82;letter-spacing:-.045em}
+.intro .gloss{margin:1.4rem 0 0;font-size:clamp(1.1rem,2vw,1.5rem)}
+.intro .hook{margin:clamp(2rem,5vw,4rem) 0 0;max-width:22ch;font-family:var(--display);font-weight:500;font-size:clamp(1.6rem,3.6vw,3rem);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.intro .who{margin:1.6rem 0 0;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+
+/* Chapitres */
+.chapter{border-top:1px solid var(--ink)}
+.ch-head{padding-block:clamp(110px,26vh,300px) clamp(110px,24vh,280px)}
+.ch-head h2{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(3rem,10.5vw,9.5rem);line-height:.88;letter-spacing:-.04em}
+.ch-head p{margin:clamp(1.4rem,3vw,2.4rem) 0 0;max-width:44ch;color:var(--soft);font-size:1.05rem}
+.index{list-style:none;margin:clamp(2rem,4vw,3.2rem) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.92rem}
+.index a{text-decoration:none;border-bottom:1px solid var(--line)}
+.index a:hover{border-color:var(--rose)}
+
+/* Projets */
+.project{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);padding-block:clamp(40px,6vw,88px);border-top:1px solid var(--line)}
+.ch-head + .project{border-top:1px solid var(--line)}
+.p-text{min-width:0;align-self:start;position:sticky;top:calc(env(safe-area-inset-top, 0px) + 84px)}
+.project h3{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,3.2vw,2.8rem);line-height:1;letter-spacing:-.02em}
+.gloss{margin:.6rem 0 0;font-size:1.1rem;font-weight:600;color:var(--rose);font-style:normal}
+.gloss span{font-style:normal;font-weight:600}
+.meta{margin:1.6rem 0 0;display:grid;gap:0;border-top:1px solid var(--line);font-size:.92rem}
+.meta div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding-block:.6rem;border-bottom:1px solid var(--line)}
+.meta dt{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);padding-top:.25em}
+.meta dd{margin:0}
+.body{margin:1.2rem 0 0;max-width:46ch;font-size:.98rem}
+.p-media{min-width:0;display:grid;gap:clamp(12px,1.6vw,22px)}
+.grid{display:grid;gap:clamp(12px,1.6vw,22px);align-items:start}
+.grid.n1{grid-template-columns:minmax(0,1fr)}
+.grid.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid.plans.n1{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.fig{margin:0;min-width:0}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;font:inherit;color:inherit}
+.fig img{display:block;width:100%;height:auto;background:var(--tint)}
+.grid.n5{grid-template-columns:repeat(6,minmax(0,1fr))}
+.grid.n5 .fig{grid-column:span 2}
+.grid.n5 .fig:nth-child(-n+2){grid-column:span 3}
+.grid.even .fig img{aspect-ratio:var(--ar);object-fit:cover}
+.fig.plan img{background:var(--paper);max-height:440px;object-fit:contain;object-position:left top}
+.grid.plans{margin-top:clamp(12px,2vw,28px);gap:clamp(20px,3vw,44px)}
+#thiers .fig.plan img{max-height:220px}
+#thiers .grid.plans{grid-template-columns:repeat(2,minmax(0,220px))}
+.fig figcaption{margin-top:.5rem;font-size:.8rem;color:var(--soft);line-height:1.4}
+
+/* À propos */
+.propos .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);padding-block:clamp(40px,6vw,88px)}
+.propos h2{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1;letter-spacing:-.025em}
+.propos .side{align-self:start;position:sticky;top:calc(env(safe-area-inset-top, 0px) + 84px);min-width:0}
+.propos .big{margin:1.6rem 0 0;font-family:var(--display);font-weight:500;font-size:clamp(1.4rem,2.6vw,2.1rem);line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+.propos .side p:not(.big){margin:1.2rem 0 0;max-width:42ch;color:var(--soft)}
+.propos .prose{min-width:0;max-width:62ch;font-size:1.05rem;line-height:1.65}
+.propos .prose p{margin:0 0 1.1em}
+.propos .prose .ask{font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1.25;color:var(--ink);margin:1.4em 0}
+.propos .prose ul{margin:0 0 1.4em;padding:0;list-style:none;border-top:1px solid var(--line)}
+.propos .prose li{padding:.7em 0 .7em 1.4em;border-bottom:1px solid var(--line);position:relative}
+.propos .prose li::before{content:"*";position:absolute;left:0;color:var(--oxide);font-weight:600}
+.propos .prose h3{margin:2.2em 0 .8em;font-family:var(--display);font-weight:800;font-size:1.5rem;letter-spacing:-.01em}
+
+/* Grande image pleine largeur, pour quelques projets */
+.project.has-bleed{border-top:0;padding-top:0}
+.fig.bleed{grid-column:1/-1;margin-inline:calc(50% - 50vw);margin-bottom:clamp(8px,2vw,28px)}
+.fig.bleed img{aspect-ratio:16/9;max-height:92vh;object-fit:cover;background:var(--tint)}
+.fig.bleed figcaption{padding-left:var(--gut);padding-right:var(--gut-r);max-width:1320px;margin-inline:auto}
+main{overflow-x:clip}
+
+/* Parcours */
+.about .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);padding-block:clamp(40px,6vw,88px)}
+.about h2,.contact h2{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1;letter-spacing:-.025em}
+.about .side p{margin:1.2rem 0 0;max-width:40ch}
+.about .side ul{list-style:none;margin:1.6rem 0 0;padding:0;font-size:.92rem;border-top:1px solid var(--line)}
+.about .side li{padding-block:.6rem;border-bottom:1px solid var(--line);display:grid;grid-template-columns:4em minmax(0,1fr);gap:12px}
+.about .side li b{font-weight:500;font-variant-numeric:tabular-nums;color:var(--soft)}
+.steps{display:grid;gap:0;min-width:0}
+.step{display:grid;grid-template-columns:9em minmax(0,1fr);gap:8px 24px;padding-block:1.6rem;border-top:1px solid var(--line)}
+.step:first-child{border-top:0;padding-top:0}
+.step .when{font-variant-numeric:tabular-nums;color:var(--soft);font-size:.92rem;padding-top:.3em}
+.step h3{margin:0;font-family:var(--display);font-weight:800;font-size:1.35rem;letter-spacing:-.01em}
+.step h3 span{font-family:var(--text);font-weight:400;font-size:.92rem;color:var(--soft);letter-spacing:0;margin-left:.5em}
+.step ul{margin:.8rem 0 0;padding:0;list-style:none;font-size:.95rem;display:grid;gap:.35rem}
+.step li em{font-style:normal;color:var(--soft)}
+
+/* Contact */
+.contact{background:var(--ink);color:var(--paper)}
+.contact .wrap{padding-block:clamp(48px,7vw,104px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);align-items:end}
+.contact .lines{display:grid;gap:.9rem;min-width:0}
+.contact .mail{font-family:var(--display);font-weight:500;font-size:clamp(1.3rem,3vw,2.2rem);letter-spacing:-.01em;overflow-wrap:anywhere;user-select:all}
+.contact .row{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.contact button{font:inherit;font-size:.85rem;color:var(--paper);background:none;border:1px solid var(--soft);padding:.45em 1em;cursor:pointer}
+.contact button:hover{border-color:var(--paper)}
+.contact .more{font-size:.95rem;color:var(--line)}
+.contact .more a{color:var(--paper)}
+.foot{background:var(--ink);color:var(--soft);font-size:.8rem;border-top:1px solid #36312a}
+.foot .wrap{padding-block:18px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+
+/* Agrandissement */
+dialog.lb{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--paper);color:var(--ink)}
+dialog.lb::backdrop{background:var(--paper)}
+.lb-in{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:calc(env(safe-area-inset-top, 0px) + 12px) var(--gut-r) calc(env(safe-area-inset-bottom, 0px) + 14px) var(--gut)}
+.lb-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.85rem;color:var(--soft)}
+.lb-bar div{display:flex;gap:8px}
+.lb button{font:inherit;font-size:.85rem;color:var(--ink);background:none;border:1px solid var(--line);padding:.45em 1em;cursor:pointer}
+.lb button:hover{border-color:var(--ink)}
+.lb-img{min-height:0;display:flex;align-items:center;justify-content:center;padding-block:12px}
+.lb-img img{max-width:100%;max-height:100%;object-fit:contain}
+.lb-cap{text-align:center;font-size:.9rem;color:var(--soft)}
+
+@media (max-width:860px){
+  .hero .wrap,.project,.about .wrap,.contact .wrap,.propos .wrap{grid-template-columns:minmax(0,1fr)}
+  .p-text,.propos .side{position:static}
+  .hero .wrap{align-items:start}
+  .grid.n3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid.plans.n1{grid-template-columns:minmax(0,1fr)}
+  .grid.n5 .fig,.grid.n5 .fig:nth-child(-n+2){grid-column:span 3}
+  .step{grid-template-columns:minmax(0,1fr)}
+  .brand small{display:none}
+}
+@media (max-width:480px){
+  .grid.plans.n2,.grid.plans.n3{grid-template-columns:minmax(0,1fr)}
+  .nav{gap:2px 16px;font-size:.85rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#accueil">ECHT<small>Elodie Adam, architecte HMONP</small></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#constructions">Constructions</a>
+      <a href="#renovations">Rénovations</a>
+      <a href="#design">Design d’espace</a>
+      <a href="#a-propos">Echt ?</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="intro" id="accueil">
+  <div class="wrap">
+    <h1>ECHT</h1>
+    <p class="gloss"><span aria-hidden="true">*</span> authentique, en alsacien</p>
+    <p class="hook">Une architecture authentique, avec ce qu’il faut d’audace.</p>
+    <p class="who">Elodie Adam, architecte HMONP · Reims</p>
+  </div>
+</section>
+
+<section class="chapter" id="constructions"><div class="wrap"><header class="ch-head"><h2>Constructions</h2><p>Construire du neuf qui s’installe comme s’il avait toujours été là.</p><ul class="index" aria-label="Projets : Constructions"><li><a href="#vimort">Le Vimort</a></li><li><a href="#langhus">s Langhüs</a></li><li><a href="#fachwerk">s Fachwerk</a></li><li><a href="#eck">s Eck</a></li><li><a href="#pente">La pente</a></li><li><a href="#zwilling">Zwilling</a></li><li><a href="#puisieulx">Puisieulx</a></li><li><a href="#heu">Heu</a></li><li><a href="#schopf">d’Schopf</a></li><li><a href="#hamf">Hàmf</a></li><li><a href="#acy">Acy-Romance</a></li><li><a href="#malle">La Malle</a></li></ul></header><article class="project" id="vimort">
+<div class="p-text">
+<h3>Le Vimort</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · construction de deux maisons individuelles</dd></div><div><dt>Avancement</dt><dd>En cours d’étude</dd></div><div><dt>Lieu</dt><dd>Noirétable (42)</dd></div></dl>
+<p class="body">À Noirétable, ces maisons neuves en pierre et bois se posent dans la pente, comme si le hameau avait toujours été là.</p>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p24-1.jpg" data-cap="Les deux maisons dans la pente (vue projetée)" aria-label="Agrandir : Les deux maisons dans la pente (vue projetée)"><img src="img/p24-1.jpg" width="1672" height="941" alt="Les deux maisons dans la pente (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Les deux maisons dans la pente (vue projetée)</figcaption></figure>
+<div class="grid even n1" style="--ar:1.7768"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p25-2.jpg" data-cap="Vue projetée sur l’entrée du lot 1" aria-label="Agrandir : Vue projetée sur l’entrée du lot 1"><img src="img/p25-2.jpg" width="1672" height="941" alt="Vue projetée sur l’entrée du lot 1" loading="lazy" decoding="async"></button><figcaption>Vue projetée sur l’entrée du lot 1</figcaption></figure></div>
+<div class="grid plans n1"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p25-1.jpg" data-cap="Plan d’implantation, rez-de-chaussée" aria-label="Agrandir : Plan d’implantation, rez-de-chaussée"><img src="img/p25-1.jpg" width="1800" height="1208" alt="Plan d’implantation, rez-de-chaussée" loading="lazy" decoding="async"></button><figcaption>Plan d’implantation, rez-de-chaussée</figcaption></figure></div>
+</div></article>
+<article class="project" id="langhus">
+<div class="p-text">
+<h3>s Langhüs</h3>
+<p class="gloss"><span aria-hidden="true">*</span> la maison en longueur</p>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · construction d’une maison individuelle</dd></div><div><dt>Avancement</dt><dd>Livré en 2022</dd></div><div><dt>Lieu</dt><dd>Barr (67)</dd></div></dl>
+<p class="body">L’intérêt de ce projet était de respecter une contrainte de plain-pied ainsi qu’une toiture à deux pans symétriques.</p>
+<p class="body">L’idée a été d’appuyer sur cet effet de longère que l’on viendrait creuser : les vides ainsi créés protègent la maison et la mettent à distance de l’espace public.</p>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p26-1.jpg" data-cap="Façade sur rue (vue projetée)" aria-label="Agrandir : Façade sur rue (vue projetée)"><img src="img/p26-1.jpg" width="1800" height="1013" alt="Façade sur rue (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Façade sur rue (vue projetée)</figcaption></figure>
+<div class="grid plans n2"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p27-1.jpg" data-cap="Axonométrie" aria-label="Agrandir : Axonométrie"><img src="img/p27-1.jpg" width="1450" height="1800" alt="Axonométrie" loading="lazy" decoding="async"></button><figcaption>Axonométrie</figcaption></figure><figure class="fig plan "><button type="button" class="zoom" data-src="img/p27-2.jpg" data-cap="Plan du rez-de-chaussée" aria-label="Agrandir : Plan du rez-de-chaussée"><img src="img/p27-2.jpg" width="1448" height="1086" alt="Plan du rez-de-chaussée" loading="lazy" decoding="async"></button><figcaption>Plan du rez-de-chaussée</figcaption></figure></div>
+</div></article>
+<article class="project" id="fachwerk">
+<div class="p-text">
+<h3>s Fachwerk</h3>
+<p class="gloss"><span aria-hidden="true">*</span> le colombage</p>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · construction d’une maison individuelle</dd></div><div><dt>Avancement</dt><dd>Livré en 2021</dd></div><div><dt>Lieu</dt><dd>Barr (67)</dd></div></dl>
+<p class="body">L’enjeu de ce projet était de construire une maison sur une parcelle étroite, en longueur, avec des contraintes liées au PLU très imposantes.</p>
+<p class="body">L’idée était de proposer deux volumes en translation, permettant d’optimiser l’ensoleillement, et de réinterpréter le colombage en proposant un rythme plus actuel, associé à un volume en rez-de-chaussée en bardage bois.</p>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p28-1.jpg" data-cap="Pignon sur jardin (vue projetée)" aria-label="Agrandir : Pignon sur jardin (vue projetée)"><img src="img/p28-1.jpg" width="1350" height="1800" alt="Pignon sur jardin (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Pignon sur jardin (vue projetée)</figcaption></figure>
+<div class="grid plans n2"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p29-1.jpg" data-cap="Axonométrie" aria-label="Agrandir : Axonométrie"><img src="img/p29-1.jpg" width="1800" height="1312" alt="Axonométrie" loading="lazy" decoding="async"></button><figcaption>Axonométrie</figcaption></figure><figure class="fig plan "><button type="button" class="zoom" data-src="img/p29-2.jpg" data-cap="Plan du rez-de-chaussée" aria-label="Agrandir : Plan du rez-de-chaussée"><img src="img/p29-2.jpg" width="1800" height="600" alt="Plan du rez-de-chaussée" loading="lazy" decoding="async"></button><figcaption>Plan du rez-de-chaussée</figcaption></figure></div>
+</div></article>
+<article class="project" id="eck">
+<div class="p-text">
+<h3>s Eck</h3>
+<p class="gloss"><span aria-hidden="true">*</span> le quartier</p>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · construction de deux maisons individuelles</dd></div><div><dt>Avancement</dt><dd>Livré en 2021</dd></div><div><dt>Lieu</dt><dd>Châtenois (67)</dd></div></dl>
+<p class="body">La volumétrie de ces deux maisons a eu pour but de pouvoir distribuer les maisons en partie centrale et que chacune d’elles puisse disposer de son espace privatif sans vis-à-vis.</p>
+<p class="body">Le rythme en façade a été apporté par une mise en œuvre de joints à tirer dans l’enduit.</p>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p30-1.jpg" data-cap="Les deux maisons depuis la rue" aria-label="Agrandir : Les deux maisons depuis la rue"><img src="img/p30-1.jpg" width="1800" height="1450" alt="Les deux maisons depuis la rue" loading="lazy" decoding="async"></button><figcaption>Les deux maisons depuis la rue</figcaption></figure>
+<div class="grid plans n2"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p31-1.jpg" data-cap="Axonométrie" aria-label="Agrandir : Axonométrie"><img src="img/p31-1.jpg" width="1450" height="1800" alt="Axonométrie" loading="lazy" decoding="async"></button><figcaption>Axonométrie</figcaption></figure><figure class="fig plan "><button type="button" class="zoom" data-src="img/p31-2.jpg" data-cap="Plan du rez-de-chaussée" aria-label="Agrandir : Plan du rez-de-chaussée"><img src="img/p31-2.jpg" width="1800" height="1394" alt="Plan du rez-de-chaussée" loading="lazy" decoding="async"></button><figcaption>Plan du rez-de-chaussée</figcaption></figure></div>
+</div></article>
+<article class="project" id="pente">
+<div class="p-text">
+<h3>La pente</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · construction d’une maison individuelle</dd></div><div><dt>Avancement</dt><dd>Livré en 2022</dd></div><div><dt>Lieu</dt><dd>Courcelles-Sapicourt (51)</dd></div></dl>
+<p class="body">L’enjeu de ce projet était de pouvoir développer un programme « plain-pied » sur un terrain présentant une forte déclivité. Il a fallu jouer sur un jeu de paliers et de terrasses afin de proposer des espaces jour / nuit orientés vers une terrasse centrale.</p>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p32-1.jpg" data-cap="La maison dans son terrain (vue projetée)" aria-label="Agrandir : La maison dans son terrain (vue projetée)"><img src="img/p32-1.jpg" width="1800" height="1350" alt="La maison dans son terrain (vue projetée)" loading="lazy" decoding="async"></button><figcaption>La maison dans son terrain (vue projetée)</figcaption></figure>
+<div class="grid plans n2"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p33-1.jpg" data-cap="Axonométrie" aria-label="Agrandir : Axonométrie"><img src="img/p33-1.jpg" width="1450" height="1800" alt="Axonométrie" loading="lazy" decoding="async"></button><figcaption>Axonométrie</figcaption></figure><figure class="fig plan "><button type="button" class="zoom" data-src="img/p33-2.jpg" data-cap="Plan du rez-de-chaussée" aria-label="Agrandir : Plan du rez-de-chaussée"><img src="img/p33-2.jpg" width="1185" height="1800" alt="Plan du rez-de-chaussée" loading="lazy" decoding="async"></button><figcaption>Plan du rez-de-chaussée</figcaption></figure></div>
+</div></article>
+<article class="project" id="zwilling">
+<div class="p-text">
+<h3>Zwilling</h3>
+<p class="gloss"><span aria-hidden="true">*</span> les jumelles</p>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · construction de maisons jumelées</dd></div><div><dt>Avancement</dt><dd>Livrées en 2024</dd></div><div><dt>Lieu</dt><dd>Heiligenstein (67)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p34-1.jpg" data-cap="Les deux pignons (vue projetée)" aria-label="Agrandir : Les deux pignons (vue projetée)"><img src="img/p34-1.jpg" width="1800" height="1350" alt="Les deux pignons (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Les deux pignons (vue projetée)</figcaption></figure>
+<div class="grid plans n2"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p35-1.jpg" data-cap="Axonométrie" aria-label="Agrandir : Axonométrie"><img src="img/p35-1.jpg" width="1080" height="1350" alt="Axonométrie" loading="lazy" decoding="async"></button><figcaption>Axonométrie</figcaption></figure><figure class="fig plan "><button type="button" class="zoom" data-src="img/p35-2.jpg" data-cap="Plan d’implantation, rez-de-chaussée" aria-label="Agrandir : Plan d’implantation, rez-de-chaussée"><img src="img/p35-2.jpg" width="1272" height="1800" alt="Plan d’implantation, rez-de-chaussée" loading="lazy" decoding="async"></button><figcaption>Plan d’implantation, rez-de-chaussée</figcaption></figure></div>
+</div></article>
+<article class="project" id="puisieulx">
+<div class="p-text">
+<h3>Puisieulx</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · construction d’une maison individuelle</dd></div><div><dt>Avancement</dt><dd>En cours de construction</dd></div><div><dt>Lieu</dt><dd>Puisieulx (51)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p36-1.jpg" data-cap="Vue projetée depuis l’accès" aria-label="Agrandir : Vue projetée depuis l’accès"><img src="img/p36-1.jpg" width="1800" height="1800" alt="Vue projetée depuis l’accès" loading="lazy" decoding="async"></button><figcaption>Vue projetée depuis l’accès</figcaption></figure>
+<div class="grid plans n2"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p37-1.jpg" data-cap="Axonométrie" aria-label="Agrandir : Axonométrie"><img src="img/p37-1.jpg" width="1450" height="1800" alt="Axonométrie" loading="lazy" decoding="async"></button><figcaption>Axonométrie</figcaption></figure><figure class="fig plan "><button type="button" class="zoom" data-src="img/p37-2.jpg" data-cap="Plan d’implantation, rez-de-chaussée" aria-label="Agrandir : Plan d’implantation, rez-de-chaussée"><img src="img/p37-2.jpg" width="1254" height="1254" alt="Plan d’implantation, rez-de-chaussée" loading="lazy" decoding="async"></button><figcaption>Plan d’implantation, rez-de-chaussée</figcaption></figure></div>
+</div></article>
+<article class="project" id="heu">
+<div class="p-text">
+<h3>Heu</h3>
+<p class="gloss"><span aria-hidden="true">*</span> le foin</p>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · surélévation d’une dépendance et d’un garage pour la création d’une zone de stockage de foin (Heu en allemand)</dd></div><div><dt>Avancement</dt><dd>Permis accordé en 2026</dd></div><div><dt>Lieu</dt><dd>Heiligenstein (67)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p38-1.jpg" data-cap="Vue projetée depuis le domaine public" aria-label="Agrandir : Vue projetée depuis le domaine public"><img src="img/p38-1.jpg" width="1344" height="1800" alt="Vue projetée depuis le domaine public" loading="lazy" decoding="async"></button><figcaption>Vue projetée depuis le domaine public</figcaption></figure>
+</div></article>
+<article class="project" id="schopf">
+<div class="p-text">
+<h3>d’Schopf</h3>
+<p class="gloss"><span aria-hidden="true">*</span> le séchoir</p>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · restructuration d’un corps de ferme et séchoir à tabac en logements</dd></div><div><dt>Avancement</dt><dd>Livré en 2026</dd></div><div><dt>Lieu</dt><dd>Bourgheim (67)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p39-1.jpg" data-cap="Vue projetée depuis la cour" aria-label="Agrandir : Vue projetée depuis la cour"><img src="img/p39-1.jpg" width="1800" height="1800" alt="Vue projetée depuis la cour" loading="lazy" decoding="async"></button><figcaption>Vue projetée depuis la cour</figcaption></figure>
+</div></article>
+<article class="project" id="hamf">
+<div class="p-text">
+<h3>Hàmf</h3>
+<p class="gloss"><span aria-hidden="true">*</span> le chanvre</p>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · démolition de la grange en fond de parcelle et construction d’une maison individuelle en ossature bois et remplissage chanvre (Hàmf en alsacien)</dd></div><div><dt>Avancement</dt><dd>En cours d’étude</dd></div><div><dt>Lieu</dt><dd>Bourgheim (67)</dd></div></dl>
+<p class="body">Réutilisation des pierres de la grange, ossature apparente et remplissage chaux en extérieur.</p>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p40-1.jpg" data-cap="Vue projetée sur le pignon de la maison" aria-label="Agrandir : Vue projetée sur le pignon de la maison"><img src="img/p40-1.jpg" width="1800" height="1798" alt="Vue projetée sur le pignon de la maison" loading="lazy" decoding="async"></button><figcaption>Vue projetée sur le pignon de la maison</figcaption></figure>
+<div class="grid even n1" style="--ar:1.0000"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p41-2.jpg" data-cap="Vue projetée sur la façade sud" aria-label="Agrandir : Vue projetée sur la façade sud"><img src="img/p41-2.jpg" width="1800" height="1800" alt="Vue projetée sur la façade sud" loading="lazy" decoding="async"></button><figcaption>Vue projetée sur la façade sud</figcaption></figure></div>
+<div class="grid plans n1"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p41-1.jpg" data-cap="Plan du rez-de-chaussée" aria-label="Agrandir : Plan du rez-de-chaussée"><img src="img/p41-1.jpg" width="1800" height="1267" alt="Plan du rez-de-chaussée" loading="lazy" decoding="async"></button><figcaption>Plan du rez-de-chaussée</figcaption></figure></div>
+</div></article>
+<article class="project" id="acy">
+<div class="p-text">
+<h3>Acy-Romance</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · construction d’un cabinet dentaire</dd></div><div><dt>Avancement</dt><dd>Chantier en cours</dd></div><div><dt>Lieu</dt><dd>Acy-Romance (08)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p42-1.jpg" data-cap="Vue projetée depuis le stationnement" aria-label="Agrandir : Vue projetée depuis le stationnement"><img src="img/p42-1.jpg" width="1800" height="1013" alt="Vue projetée depuis le stationnement" loading="lazy" decoding="async"></button><figcaption>Vue projetée depuis le stationnement</figcaption></figure>
+<div class="grid even n1" style="--ar:1.7769"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p43-2.jpg" data-cap="L’accueil (vue projetée)" aria-label="Agrandir : L’accueil (vue projetée)"><img src="img/p43-2.jpg" width="1800" height="1013" alt="L’accueil (vue projetée)" loading="lazy" decoding="async"></button><figcaption>L’accueil (vue projetée)</figcaption></figure></div>
+<div class="grid plans n1"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p43-1.jpg" data-cap="Plan du rez-de-chaussée" aria-label="Agrandir : Plan du rez-de-chaussée"><img src="img/p43-1.jpg" width="1800" height="1800" alt="Plan du rez-de-chaussée" loading="lazy" decoding="async"></button><figcaption>Plan du rez-de-chaussée</figcaption></figure></div>
+</div></article>
+<article class="project" id="malle">
+<div class="p-text">
+<h3>La Malle</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · construction d’un entrepôt dédié au stockage de produits frais et à la transformation de pommes de terre, 1 800 m²</dd></div><div><dt>Avancement</dt><dd>Permis accordé en 2026</dd></div><div><dt>Lieu</dt><dd>Saint-Brice-Courcelles (51)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p44-1.jpg" data-cap="Vue projetée depuis la rue de la Malle sur les cellules arrière" aria-label="Agrandir : Vue projetée depuis la rue de la Malle sur les cellules arrière"><img src="img/p44-1.jpg" width="1800" height="1005" alt="Vue projetée depuis la rue de la Malle sur les cellules arrière" loading="lazy" decoding="async"></button><figcaption>Vue projetée depuis la rue de la Malle sur les cellules arrière</figcaption></figure>
+</div></article></div></section>
+<section class="chapter" id="renovations"><div class="wrap"><header class="ch-head"><h2>Rénovations</h2><p>Écouter l’histoire d’un lieu, s’y adapter, puis lui écrire une suite.</p><ul class="index" aria-label="Projets : Rénovations"><li><a href="#thiers">Thiers</a></li><li><a href="#amor">Amor</a></li><li><a href="#alger">Alger</a></li><li><a href="#ares">Ares</a></li><li><a href="#hamlich">Hämlich</a></li></ul></header><article class="project" id="thiers">
+<div class="p-text">
+<h3>Thiers</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission complète, déco comprise · rénovation et restructuration d’un immeuble en 6 logements</dd></div><div><dt>Avancement</dt><dd>Livré en 2023</dd></div><div><dt>Lieu</dt><dd>Reims (51)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p49-1.jpg" data-cap="Vue sur le lot 2" aria-label="Agrandir : Vue sur le lot 2"><img src="img/p49-1.jpg" width="1800" height="1202" alt="Vue sur le lot 2" loading="lazy" decoding="async"></button><figcaption>Vue sur le lot 2</figcaption></figure>
+<div class="grid even n1" style="--ar:1.5873"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p46-1.jpg" data-cap="Vue sur le lot 1" aria-label="Agrandir : Vue sur le lot 1"><img src="img/p46-1.jpg" width="1800" height="1134" alt="Vue sur le lot 1" loading="lazy" decoding="async"></button><figcaption>Vue sur le lot 1</figcaption></figure></div>
+<div class="grid even n3" style="--ar:0.7500"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p47-2.jpg" data-cap="État existant, les combles" aria-label="Agrandir : État existant, les combles"><img src="img/p47-2.jpg" width="1350" height="1800" alt="État existant, les combles" loading="lazy" decoding="async"></button><figcaption>État existant, les combles</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p47-3.jpg" data-cap="État existant, la charpente" aria-label="Agrandir : État existant, la charpente"><img src="img/p47-3.jpg" width="1350" height="1800" alt="État existant, la charpente" loading="lazy" decoding="async"></button><figcaption>État existant, la charpente</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p47-1.jpg" data-cap="État existant, le sol" aria-label="Agrandir : État existant, le sol"><img src="img/p47-1.jpg" width="1350" height="1800" alt="État existant, le sol" loading="lazy" decoding="async"></button><figcaption>État existant, le sol</figcaption></figure></div>
+<div class="grid plans n2"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p48-1.jpg" data-cap="Plan projeté" aria-label="Agrandir : Plan projeté"><img src="img/p48-1.jpg" width="1450" height="1800" alt="Plan projeté" loading="lazy" decoding="async"></button><figcaption>Plan projeté</figcaption></figure><figure class="fig plan "><button type="button" class="zoom" data-src="img/p48-2.jpg" data-cap="Plan existant" aria-label="Agrandir : Plan existant"><img src="img/p48-2.jpg" width="1450" height="1800" alt="Plan existant" loading="lazy" decoding="async"></button><figcaption>Plan existant</figcaption></figure></div>
+</div></article>
+<article class="project" id="amor">
+<div class="p-text">
+<h3>Amor</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Rénovation complète d’une maison individuelle de 250 m²</dd></div><div><dt>Avancement</dt><dd>Livrée en 2023</dd></div><div><dt>Lieu</dt><dd>Reims (51)</dd></div></dl>
+<p class="body">Au cœur de la ville de Reims : restructuration complète, démolition, réaménagement des volumes et création d’une extension de 15 m² en rez-de-chaussée.</p>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p50-1.jpg" data-cap="La bibliothèque" aria-label="Agrandir : La bibliothèque"><img src="img/p50-1.jpg" width="1350" height="1800" alt="La bibliothèque" loading="lazy" decoding="async"></button><figcaption>La bibliothèque</figcaption></figure>
+<div class="grid even n2" style="--ar:0.7500"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p52-1.jpg" data-cap="La cuisine" aria-label="Agrandir : La cuisine"><img src="img/p52-1.jpg" width="1350" height="1800" alt="La cuisine" loading="lazy" decoding="async"></button><figcaption>La cuisine</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p52-2.jpg" data-cap="La salle à manger" aria-label="Agrandir : La salle à manger"><img src="img/p52-2.jpg" width="1350" height="1800" alt="La salle à manger" loading="lazy" decoding="async"></button><figcaption>La salle à manger</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p52-3.jpg" data-cap="Une chambre" aria-label="Agrandir : Une chambre"><img src="img/p52-3.jpg" width="1350" height="1800" alt="Une chambre" loading="lazy" decoding="async"></button><figcaption>Une chambre</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p52-4.jpg" data-cap="La salle de bains" aria-label="Agrandir : La salle de bains"><img src="img/p52-4.jpg" width="1350" height="1800" alt="La salle de bains" loading="lazy" decoding="async"></button><figcaption>La salle de bains</figcaption></figure></div>
+<div class="grid plans n3"><figure class="fig plan "><button type="button" class="zoom" data-src="img/p51-1.jpg" data-cap="R+1, état existant et état projeté" aria-label="Agrandir : R+1, état existant et état projeté"><img src="img/p51-1.jpg" width="901" height="1800" alt="R+1, état existant et état projeté" loading="lazy" decoding="async"></button><figcaption>R+1, état existant et état projeté</figcaption></figure><figure class="fig plan "><button type="button" class="zoom" data-src="img/p51-2.jpg" data-cap="Rez-de-chaussée, état existant" aria-label="Agrandir : Rez-de-chaussée, état existant"><img src="img/p51-2.jpg" width="817" height="1800" alt="Rez-de-chaussée, état existant" loading="lazy" decoding="async"></button><figcaption>Rez-de-chaussée, état existant</figcaption></figure><figure class="fig plan "><button type="button" class="zoom" data-src="img/p51-3.jpg" data-cap="Rez-de-chaussée, état projeté" aria-label="Agrandir : Rez-de-chaussée, état projeté"><img src="img/p51-3.jpg" width="817" height="1800" alt="Rez-de-chaussée, état projeté" loading="lazy" decoding="async"></button><figcaption>Rez-de-chaussée, état projeté</figcaption></figure></div>
+</div></article>
+<article class="project" id="alger">
+<div class="p-text">
+<h3>Alger</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Restructuration d’une maison individuelle au sein d’un quartier résidentiel</dd></div><div><dt>Avancement</dt><dd>Livrée en 2023</dd></div><div><dt>Lieu</dt><dd>Reims (51)</dd></div></dl>
+<p class="body">L’objet du projet portait essentiellement sur la transformation d’un garage en cuisine et pièce de vie.</p>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p54-1.jpg" data-cap="La pièce de vie" aria-label="Agrandir : La pièce de vie"><img src="img/p54-1.jpg" width="1350" height="1800" alt="La pièce de vie" loading="lazy" decoding="async"></button><figcaption>La pièce de vie</figcaption></figure>
+<div class="grid even n5" style="--ar:0.6989"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p53-1.jpg" data-cap="La cuisine" aria-label="Agrandir : La cuisine"><img src="img/p53-1.jpg" width="1258" height="1800" alt="La cuisine" loading="lazy" decoding="async"></button><figcaption>La cuisine</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p55-1.jpg" data-cap="La salle de bains" aria-label="Agrandir : La salle de bains"><img src="img/p55-1.jpg" width="1350" height="1800" alt="La salle de bains" loading="lazy" decoding="async"></button><figcaption>La salle de bains</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p55-2.jpg" data-cap="Le lave-mains" aria-label="Agrandir : Le lave-mains"><img src="img/p55-2.jpg" width="1204" height="1800" alt="Le lave-mains" loading="lazy" decoding="async"></button><figcaption>Le lave-mains</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p55-3.jpg" data-cap="La vasque" aria-label="Agrandir : La vasque"><img src="img/p55-3.jpg" width="1350" height="1800" alt="La vasque" loading="lazy" decoding="async"></button><figcaption>La vasque</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p55-4.jpg" data-cap="Le couloir" aria-label="Agrandir : Le couloir"><img src="img/p55-4.jpg" width="1214" height="1800" alt="Le couloir" loading="lazy" decoding="async"></button><figcaption>Le couloir</figcaption></figure></div>
+</div></article>
+<article class="project" id="ares">
+<div class="p-text">
+<h3>Ares</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission complète, déco comprise · rénovation et aménagement d’un local professionnel en salle de boxe</dd></div><div><dt>Avancement</dt><dd>Livré en 2024</dd></div><div><dt>Lieu</dt><dd>Reims (51)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/ares-1.jpg" data-cap="Les vestiaires" aria-label="Agrandir : Les vestiaires"><img src="img/ares-1.jpg" width="1000" height="1438" alt="Les vestiaires" loading="lazy" decoding="async"></button><figcaption>Les vestiaires</figcaption></figure>
+<div class="grid even n2" style="--ar:0.7281"><figure class="fig vue "><button type="button" class="zoom" data-src="img/ares-2.jpg" data-cap="Le mur d’entraînement" aria-label="Agrandir : Le mur d’entraînement"><img src="img/ares-2.jpg" width="565" height="776" alt="Le mur d’entraînement" loading="lazy" decoding="async"></button><figcaption>Le mur d’entraînement</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/ares-3.jpg" data-cap="Le rangement des gants" aria-label="Agrandir : Le rangement des gants"><img src="img/ares-3.jpg" width="535" height="776" alt="Le rangement des gants" loading="lazy" decoding="async"></button><figcaption>Le rangement des gants</figcaption></figure></div>
+</div></article>
+<article class="project" id="hamlich">
+<div class="p-text">
+<h3>Hämlich</h3>
+<p class="gloss"><span aria-hidden="true">*</span> le cocoon</p>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission complète, déco comprise · rénovation et aménagement d’un logement en cabinet paramédical</dd></div><div><dt>Avancement</dt><dd>Livré en 2026</dd></div><div><dt>Lieu</dt><dd>Sélestat (67)</dd></div></dl>
+</div><div class="p-media">
+<div class="grid even n2" style="--ar:0.7450"><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-4.jpg" data-cap="Vue sur la salle d’attente" aria-label="Agrandir : Vue sur la salle d’attente"><img src="img/hamlich-4.jpg" width="596" height="800" alt="Vue sur la salle d’attente" loading="lazy" decoding="async"></button><figcaption>Vue sur la salle d’attente</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-1.jpg" data-cap="Cabinet de psychologue" aria-label="Agrandir : Cabinet de psychologue"><img src="img/hamlich-1.jpg" width="597" height="800" alt="Cabinet de psychologue" loading="lazy" decoding="async"></button><figcaption>Cabinet de psychologue</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-2.jpg" data-cap="Cabinet de psychologue" aria-label="Agrandir : Cabinet de psychologue"><img src="img/hamlich-2.jpg" width="596" height="800" alt="Cabinet de psychologue" loading="lazy" decoding="async"></button><figcaption>Cabinet de psychologue</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-3.jpg" data-cap="Vue du couloir" aria-label="Agrandir : Vue du couloir"><img src="img/hamlich-3.jpg" width="596" height="800" alt="Vue du couloir" loading="lazy" decoding="async"></button><figcaption>Vue du couloir</figcaption></figure></div>
+</div></article></div></section>
+<section class="chapter" id="design"><div class="wrap"><header class="ch-head"><h2>Design d’espace</h2><p>Restaurant, bar, centre paramédical et studios : des intérieurs pensés par la couleur.</p><ul class="index" aria-label="Projets : Design d’espace"><li><a href="#grille">Grille-grille</a></li><li><a href="#stalingrad">Stalingrad</a></li><li><a href="#erlon">Erlon</a></li><li><a href="#le35">Le 35</a></li></ul></header><article class="project" id="grille">
+<div class="p-text">
+<h3>Grille-grille</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · aménagement d’un local professionnel en restaurant de grillades</dd></div><div><dt>Avancement</dt><dd>Étude non réalisée, 2025</dd></div><div><dt>Lieu</dt><dd>Marne (51)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p57-1.jpg" data-cap="La salle (vue projetée)" aria-label="Agrandir : La salle (vue projetée)"><img src="img/p57-1.jpg" width="1800" height="1005" alt="La salle (vue projetée)" loading="lazy" decoding="async"></button><figcaption>La salle (vue projetée)</figcaption></figure>
+</div></article>
+<article class="project" id="stalingrad">
+<div class="p-text">
+<h3>Stalingrad</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle · rénovation complète d’un bar</dd></div><div><dt>Avancement</dt><dd>Étude non réalisée, 2024</dd></div><div><dt>Lieu</dt><dd>Reims (51)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p58-2.jpg" data-cap="Le comptoir (vue projetée)" aria-label="Agrandir : Le comptoir (vue projetée)"><img src="img/p58-2.jpg" width="1800" height="1005" alt="Le comptoir (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Le comptoir (vue projetée)</figcaption></figure>
+<div class="grid even n1" style="--ar:1.7910"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p58-1.jpg" data-cap="La banquette (vue projetée)" aria-label="Agrandir : La banquette (vue projetée)"><img src="img/p58-1.jpg" width="1800" height="1005" alt="La banquette (vue projetée)" loading="lazy" decoding="async"></button><figcaption>La banquette (vue projetée)</figcaption></figure></div>
+</div></article>
+<article class="project" id="erlon">
+<div class="p-text">
+<h3>Erlon</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission partielle et mission déco · réaménagement d’un appartement en centre paramédical</dd></div><div><dt>Avancement</dt><dd>2025</dd></div><div><dt>Lieu</dt><dd>Reims (51)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p59-1.jpg" data-cap="Salle d’attente et couloir (vue projetée)" aria-label="Agrandir : Salle d’attente et couloir (vue projetée)"><img src="img/p59-1.jpg" width="1800" height="1005" alt="Salle d’attente et couloir (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Salle d’attente et couloir (vue projetée)</figcaption></figure>
+<div class="grid even n1" style="--ar:1.7910"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p60-1.jpg" data-cap="Cabinet psy (vue projetée)" aria-label="Agrandir : Cabinet psy (vue projetée)"><img src="img/p60-1.jpg" width="1800" height="1005" alt="Cabinet psy (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Cabinet psy (vue projetée)</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p60-2.jpg" data-cap="Cabinet podologie (vue projetée)" aria-label="Agrandir : Cabinet podologie (vue projetée)"><img src="img/p60-2.jpg" width="1800" height="1005" alt="Cabinet podologie (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Cabinet podologie (vue projetée)</figcaption></figure></div>
+</div></article>
+<article class="project" id="le35">
+<div class="p-text">
+<h3>Le 35</h3>
+<dl class="meta"><div><dt>Mission</dt><dd>Mission déco · rénovation et aménagement de plusieurs studios destinés à de la location saisonnière</dd></div><div><dt>Avancement</dt><dd>2024</dd></div><div><dt>Lieu</dt><dd>Reims (51)</dd></div></dl>
+</div><div class="p-media">
+<figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p61-1.jpg" data-cap="Lot 1 : tons chromatiques, bleu et orange (vue projetée)" aria-label="Agrandir : Lot 1 : tons chromatiques, bleu et orange (vue projetée)"><img src="img/p61-1.jpg" width="1800" height="1005" alt="Lot 1 : tons chromatiques, bleu et orange (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Lot 1 : tons chromatiques, bleu et orange (vue projetée)</figcaption></figure>
+<div class="grid even n1" style="--ar:1.3393"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p62-1.jpg" data-cap="Lot 2 : ambiance douce, cocooning (vue projetée)" aria-label="Agrandir : Lot 2 : ambiance douce, cocooning (vue projetée)"><img src="img/p62-1.jpg" width="1200" height="896" alt="Lot 2 : ambiance douce, cocooning (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Lot 2 : ambiance douce, cocooning (vue projetée)</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p62-2.jpg" data-cap="Lot 3 : ambiance feutrée, monochrome (vue projetée)" aria-label="Agrandir : Lot 3 : ambiance feutrée, monochrome (vue projetée)"><img src="img/p62-2.jpg" width="1152" height="864" alt="Lot 3 : ambiance feutrée, monochrome (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Lot 3 : ambiance feutrée, monochrome (vue projetée)</figcaption></figure></div>
+</div></article></div></section>
+
+<section class="chapter propos" id="a-propos">
+  <div class="wrap">
+    <div class="side">
+      <h2>Echt ?</h2>
+      <p class="big">ECHT est un mot qui signifie « authentique » en allemand et en alsacien.</p>
+      <p>J’avais envie que le nom de mon entreprise fasse référence à mes origines familiales de l’Est de la France tout en signifiant une valeur essentielle à mes yeux : l’authenticité. L’authenticité dans la relation au client mais également dans les solutions proposées.</p>
+    </div>
+    <div class="prose">
+      <p>Originaire d’Alsace, j’ai la chance d’avoir grandi dans une région marquée par une culture, une histoire et par des traditions très fortes. Ma famille est un astucieux mélange, partagée entre des terriens, des paysans et artisans, ceux que j’appelle des « faiseurs », et des âmes artistiques. Cet héritage m’a fortement inspirée, que ce soit dans le développement de mon savoir-faire ou dans mon approche du métier d’architecte.</p>
+      <p>Pour moi, l’architecture n’est pas seulement une science, c’est une réflexion globale sur le bien-vivre et le bien-être dans un monde changeant. Les lignes, les courbes, la matière, le caractère, la couleur sont au cœur de ma vision personnelle d’une architecture créative, efficace et respectueuse, où les projets ne pourraient aboutir sans écoute, partage et humilité.</p>
+      <p class="ask">Entre le geste et le regard.</p>
+      <p>Du village où j’ai grandi, entre artisans, ouvriers et agriculteurs, je garde le goût du concret, du détail bien exécuté et des solutions simples.</p>
+      <p>Et depuis toujours, j’ai un œil un peu en décalage : la couleur, le design de niche, les univers affirmés, ce que l’on ne voit pas encore partout. Longtemps, j’y ai vu une différence. Aujourd’hui, c’est ma façon de travailler.</p>
+      <p>Mes projets naissent de cette rencontre : des bâtiments ancrés dans leur territoire, ses matériaux et ses savoir-faire, et des intérieurs qui osent. Pour les clients que j’accompagne, cela veut dire :</p>
+      <ul>
+        <li>anticiper leurs usages et tout faire pour trouver des solutions adaptées ;</li>
+        <li>me positionner en tant qu’architecte en cohérence avec ce que je suis personnellement : à l’écoute, authentique, spontanée, créative ;</li>
+        <li>approcher chaque projet avec humilité et humanité ;</li>
+        <li>m’inspirer, quand c’est possible, du patrimoine territorial avec ses particularismes, en y intégrant les techniques d’aujourd’hui.</li>
+      </ul>
+      <h3>Comment je travaille ?</h3>
+      <p>Pour moi, le point de départ de tout projet architectural est l’échange en profondeur avec le client. Les solutions se nichent souvent dans le détail des habitudes quotidiennes. Cette écoute me permet d’identifier concrètement comment le client désire vivre dans son nouvel espace, comment il s’y projette aussi à moyen terme.</p>
+      <p>Ce partage me permet d’intégrer ses attentes, d’anticiper ses besoins à venir, d’entendre parfois ce qui n’est pas dit afin de proposer des couleurs, des matières ou des aménagements qui optimiseront le projet. Je rentre assez spontanément dans l’intimité de mes clients, ce qui me permet de rechercher les solutions les plus simples, les plus pragmatiques et les plus adaptées.</p>
+      <p>Jusqu’à la livraison du projet, je consacre toute mon énergie (et parfois plus) à accompagner mon client, à détecter les problèmes et à trouver des solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter about" id="parcours">
+  <div class="wrap">
+    <div class="side">
+      <h2>Parcours</h2>
+      <p>Huit ans en agence, à Strasbourg puis à Reims, sur des logements collectifs, des équipements publics et des concours, avant de créer ECHT.</p>
+      <ul>
+        <li><b>2012</b><span>Diplôme d’État d’architecte, ENSA Nancy</span></li>
+        <li><b>2017</b><span>HMONP, ENSA Strasbourg</span></li>
+        <li><b>2019</b><span>Inscription au tableau de l’Ordre des architectes</span></li>
+        <li><b>2017</b><span>Formation : management de projet architectural BIM</span></li>
+        <li><b>2022</b><span>Formation : stratégie de conception passive</span></li>
+        <li><b>2023</b><span>Formation : construction en terre crue</span></li>
+        <li><b>2024</b><span>Formation DYNAMOE : rénovation énergétique du logement individuel</span></li>
+      </ul>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="when">2020 – aujourd’hui</div>
+        <div><h3>ECHT <span>Reims</span></h3>
+          <ul><li>Création de l’agence. Constructions, rénovations et design d’espace présentés sur cette page.</li></ul></div>
+      </div>
+      <div class="step">
+        <div class="when">2016 – 2020</div>
+        <div><h3>Agence Philippe Gibert <span>Reims</span></h3>
+          <ul>
+            <li>Groupe scolaire, Écueil (51) <em>· concours lauréat, 2017 · 2 100 m²</em></li>
+            <li>Centre socio-culturel et médico-social, Strasbourg (67) <em>· concours lauréat, 2018 · 860 m²</em></li>
+            <li>28 logements, Verdun (55) <em>· procédure adaptée, lauréat, 2018</em></li>
+            <li>18 logements collectifs, Châlons-en-Champagne (51) <em>· de la faisabilité au DCE, 2018 · 2 140 m²</em></li>
+            <li>24 logements collectifs et bureaux, Charleville-Mézières (08) <em>· Habitat 08, EXE et OPR, 2017 · 2 000 m²</em></li>
+            <li>Campus « Moulin le Blanc », Charleville-Mézières (08) <em>· concours non retenu, 2016 · 4 576 m²</em></li>
+          </ul></div>
+      </div>
+      <div class="step">
+        <div class="when">2012 – 2015</div>
+        <div><h3>Urbane Kultur <span>Strasbourg</span></h3>
+          <ul>
+            <li>Centre culturel « Le Shadok », entrepôts Seegmuller, Strasbourg (67) <em>· esquisse, APS, APD · 1 846 m²</em></li>
+            <li>36 logements sociaux et commerces, écoquartier du Danube, Strasbourg (67) <em>· de l’esquisse au DCE · 3 300 m²</em></li>
+            <li>55 logements et maison de l’enfance, Lingolsheim (67) <em>· EXE et OPR · 6 500 m²</em></li>
+            <li>Centre sportif, salle des fêtes et de musique, Gambsheim (67) <em>· EXE, AOR, réception · 5 445 m²</em></li>
+            <li>Groupe scolaire « Ampère », Strasbourg (67) <em>· EXE, suivi de chantier, AOR · 4 915 m²</em></li>
+          </ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="lines">
+      <div class="row"><span class="mail" id="mail">e.adam@echt-architecture.fr</span><button type="button" id="copy">Copier l’adresse</button></div>
+      <p class="more" style="margin:0">ECHT, Reims · <a href="https://www.instagram.com/echt_architecture/" target="_blank" rel="noopener">Instagram @echt_architecture</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><span>© ECHT · Elodie Adam, architecte HMONP inscrite à l’Ordre</span><span>Images et plans : ECHT</span></div></footer>
+
+<dialog class="lb" id="lb" aria-label="Image agrandie">
+  <div class="lb-in">
+    <div class="lb-bar"><span id="lb-n"></span><div><button type="button" id="lb-prev">Précédente</button><button type="button" id="lb-next">Suivante</button><button type="button" id="lb-close">Fermer</button></div></div>
+    <div class="lb-img"><img id="lb-img" alt=""></div>
+    <div class="lb-cap" id="lb-cap"></div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var zs=[].slice.call(document.querySelectorAll('.zoom')),lb=document.getElementById('lb'),img=document.getElementById('lb-img'),
+      cap=document.getElementById('lb-cap'),n=document.getElementById('lb-n'),cur=0;
+  function show(i){cur=(i+zs.length)%zs.length;var z=zs[cur];img.src=z.dataset.src;img.alt=z.dataset.cap;
+    var t=z.closest('.project').querySelector('h3').textContent;cap.textContent=t+' · '+z.dataset.cap;n.textContent=(cur+1)+' / '+zs.length;}
+  zs.forEach(function(z,i){z.addEventListener('click',function(){show(i);if(lb.showModal)lb.showModal();else lb.setAttribute('open','');});});
+  function close(){if(lb.close)lb.close();else lb.removeAttribute('open');if(zs[cur])zs[cur].focus();}
+  document.getElementById('lb-close').addEventListener('click',close);
+  document.getElementById('lb-prev').addEventListener('click',function(){show(cur-1);});
+  document.getElementById('lb-next').addEventListener('click',function(){show(cur+1);});
+  lb.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+  document.querySelector('.lb-img').addEventListener('click',function(e){if(e.target!==img)close();});
+  var b=document.getElementById('copy'),m=document.getElementById('mail');
+  b.addEventListener('click',function(){
+    function sel(){var r=document.createRange();r.selectNodeContents(m);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Adresse sélectionnée';}
+    try{navigator.clipboard.writeText(m.textContent).then(function(){b.textContent='Adresse copiée';},sel);}catch(e){sel();}
+  });
+})();
+</script>
+</body>
+</html>
