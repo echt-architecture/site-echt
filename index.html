@@ -245,7 +245,10 @@ dialog.lb::backdrop{background:var(--paper)}
 .intro .wrap.v1{display:block;justify-items:normal;text-align:left}
 .intro .wrap.v1 .hook{margin-inline:0;max-width:24ch}
 .intro .hook .nw{white-space:nowrap}
-.hook-picto{display:inline-block;height:.82em;width:auto;margin-left:.35em;vertical-align:-.06em}
+.hook-row{display:flex;align-items:center;gap:clamp(28px,4vw,64px);margin-top:clamp(2rem,5vw,4rem);font-family:var(--display);font-size:clamp(1.6rem,3.6vw,3rem);line-height:1.12}
+.intro .hook-row .hook{margin:0;font-size:1em;flex:0 1 auto;max-width:none}
+@media (max-width:600px){.br-d{display:none}}
+.hook-heart{display:block;height:1.9em;width:auto;flex:none}
 </style>
 </head>
 <body>
@@ -269,7 +272,7 @@ dialog.lb::backdrop{background:var(--paper)}
   <div class="wrap v1">
     <h1>ECHT</h1>
     <p class="gloss"><span aria-hidden="true">*</span> authentique, en alsacien</p>
-    <p class="hook">Une architecture authentique, avec ce qu’il faut <span class="nw">d’audace.<img class="hook-picto" src="img/logo-coeur.png" width="700" height="544" alt=""></span></p>
+    <div class="hook-row"><p class="hook">Une architecture authentique,<br class="br-d"> avec ce qu’il faut d’audace.</p><img class="hook-heart" src="img/logo-coeur.png" width="700" height="544" alt=""></div>
     <p class="who">Elodie Adam, architecte HMONP et architecte d’intérieur<br>Champagne, Alsace et ailleurs</p>
   </div>
 </section>
