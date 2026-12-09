@@ -10,6 +10,7 @@
 <meta property="og:description" content="ECHT, agence d’architecture d’Elodie Adam, architecte HMONP. Maisons neuves, rénovations et design d’espace à Reims, en Champagne et en Alsace.">
 <meta property="og:image" content="img/p40-1.jpg">
 <meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
@@ -64,6 +65,23 @@ a{color:inherit}
 .intro .gloss{margin:1.4rem 0 0;font-size:clamp(1.1rem,2vw,1.5rem)}
 .intro .hook{margin:clamp(2rem,5vw,4rem) 0 0;max-width:22ch;font-family:var(--display);font-weight:500;font-size:clamp(1.6rem,3.6vw,3rem);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
 .intro .who{margin:1.6rem 0 0;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+
+.brand{display:inline-flex;align-items:center;gap:.5em}
+.brand img{height:1.35em;width:auto;display:block}
+.brand small{margin-left:.1em}
+.intro .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(32px,8vw,130px);align-items:center}
+.intro-mark{margin:0;line-height:0}
+.intro-mark img{width:clamp(200px,30vw,420px);height:auto;display:block}
+.intro .intro-text .gloss{margin-top:0}
+.intro-text{min-width:0}
+.ch-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,4vw,64px);align-items:end}
+.ch-head > div{min-width:0}
+.ch-picto{height:clamp(110px,18vw,240px);width:auto;display:block}
+@media (max-width:860px){
+  .intro .wrap,.ch-head{grid-template-columns:minmax(0,1fr)}
+  .intro-mark img{width:min(60vw,260px)}
+  .ch-picto{height:clamp(90px,26vw,140px);order:-1}
+}
 
 /* Chapitres */
 .chapter{border-top:1px solid var(--ink)}
@@ -190,7 +208,7 @@ dialog.lb::backdrop{background:var(--paper)}
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#accueil">ECHT<small>Elodie Adam, architecte HMONP</small></a>
+    <a class="brand" href="#accueil"><img src="img/logo-coeur.png" width="700" height="544" alt=""><span>ECHT</span><small>Elodie Adam, architecte HMONP</small></a>
     <nav class="nav" aria-label="Sections">
       <a href="#constructions">Constructions</a>
       <a href="#renovations">Rénovations</a>
@@ -205,14 +223,16 @@ dialog.lb::backdrop{background:var(--paper)}
 <main>
 <section class="intro" id="accueil">
   <div class="wrap">
-    <h1>ECHT</h1>
-    <p class="gloss"><span aria-hidden="true">*</span> authentique, en alsacien</p>
-    <p class="hook">Une architecture authentique, avec ce qu’il faut d’audace.</p>
-    <p class="who">Elodie Adam, architecte HMONP · Champagne, Alsace et ailleurs</p>
+    <h1 class="intro-mark"><img src="img/logo-complet.png" width="752" height="1000" alt="ECHT, archi humaine"></h1>
+    <div class="intro-text">
+      <p class="gloss"><span aria-hidden="true">*</span> authentique, en alsacien</p>
+      <p class="hook">Une architecture authentique, avec ce qu’il faut d’audace.</p>
+      <p class="who">Elodie Adam, architecte HMONP · Champagne, Alsace et ailleurs</p>
+    </div>
   </div>
 </section>
 
-<section class="chapter" id="constructions"><div class="wrap"><header class="ch-head"><h2>Constructions</h2><p>Construire du neuf qui s’installe comme s’il avait toujours été là.</p><ul class="index" aria-label="Projets : Constructions"><li><a href="#vimort">Le Vimort</a></li><li><a href="#langhus">s Langhüs</a></li><li><a href="#fachwerk">s Fachwerk</a></li><li><a href="#eck">s Eck</a></li><li><a href="#pente">Courcelles</a></li><li><a href="#zwilling">Zwilling</a></li><li><a href="#puisieulx">Puisieulx</a></li><li><a href="#heu">Heu</a></li><li><a href="#schopf">d’Schopf</a></li><li><a href="#hamf">Hàmf</a></li><li><a href="#acy">Acy-Romance</a></li><li><a href="#malle">La Malle</a></li></ul></header><article class="project" id="vimort">
+<section class="chapter" id="constructions"><div class="wrap"><header class="ch-head"><div><h2>Constructions</h2><p>Construire du neuf qui s’installe comme s’il avait toujours été là.</p><ul class="index" aria-label="Projets : Constructions"><li><a href="#vimort">Le Vimort</a></li><li><a href="#langhus">s Langhüs</a></li><li><a href="#fachwerk">s Fachwerk</a></li><li><a href="#eck">s Eck</a></li><li><a href="#pente">Courcelles</a></li><li><a href="#zwilling">Zwilling</a></li><li><a href="#puisieulx">Puisieulx</a></li><li><a href="#heu">Heu</a></li><li><a href="#schopf">d’Schopf</a></li><li><a href="#hamf">Hàmf</a></li><li><a href="#acy">Acy-Romance</a></li><li><a href="#malle">La Malle</a></li></ul></div><img class="ch-picto" src="img/picto-maison.png" width="557" height="700" alt=""></header><article class="project" id="vimort">
 <div class="p-text">
 <h3>Le Vimort</h3>
 <p class="gloss">le hameau</p>
@@ -348,7 +368,7 @@ dialog.lb::backdrop{background:var(--paper)}
 </div><div class="p-media">
 <figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p44-1.jpg" data-cap="Vue projetée depuis la rue de la Malle sur les cellules arrière" aria-label="Agrandir : Vue projetée depuis la rue de la Malle sur les cellules arrière"><img src="img/p44-1.jpg" width="1800" height="1005" alt="Vue projetée depuis la rue de la Malle sur les cellules arrière" loading="lazy" decoding="async"></button><figcaption>Vue projetée depuis la rue de la Malle sur les cellules arrière</figcaption></figure>
 </div></article></div></section>
-<section class="chapter" id="renovations"><div class="wrap"><header class="ch-head"><h2>Rénovations</h2><p>Écouter l’histoire d’un lieu, s’y adapter, puis lui écrire une suite.</p><ul class="index" aria-label="Projets : Rénovations"><li><a href="#thiers">Thiers</a></li><li><a href="#amor">Amor</a></li><li><a href="#alger">Alger</a></li><li><a href="#ares">Ares</a></li><li><a href="#hamlich">Hämlich</a></li></ul></header><article class="project" id="thiers">
+<section class="chapter" id="renovations"><div class="wrap"><header class="ch-head"><div><h2>Rénovations</h2><p>Écouter l’histoire d’un lieu, s’y adapter, puis lui écrire une suite.</p><ul class="index" aria-label="Projets : Rénovations"><li><a href="#thiers">Thiers</a></li><li><a href="#amor">Amor</a></li><li><a href="#alger">Alger</a></li><li><a href="#ares">Ares</a></li><li><a href="#hamlich">Hämlich</a></li></ul></div><img class="ch-picto" src="img/picto-echelle.png" width="504" height="700" alt=""></header><article class="project" id="thiers">
 <div class="p-text">
 <h3>Thiers</h3>
 <p class="gloss">six logements</p>
@@ -397,7 +417,7 @@ dialog.lb::backdrop{background:var(--paper)}
 </div><div class="p-media">
 <div class="grid even n2" style="--ar:0.7450"><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-4.jpg" data-cap="Vue sur la salle d’attente" aria-label="Agrandir : Vue sur la salle d’attente"><img src="img/hamlich-4.jpg" width="596" height="800" alt="Vue sur la salle d’attente" loading="lazy" decoding="async"></button><figcaption>Vue sur la salle d’attente</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-1.jpg" data-cap="Cabinet de psychologue" aria-label="Agrandir : Cabinet de psychologue"><img src="img/hamlich-1.jpg" width="597" height="800" alt="Cabinet de psychologue" loading="lazy" decoding="async"></button><figcaption>Cabinet de psychologue</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-2.jpg" data-cap="Cabinet de psychologue" aria-label="Agrandir : Cabinet de psychologue"><img src="img/hamlich-2.jpg" width="596" height="800" alt="Cabinet de psychologue" loading="lazy" decoding="async"></button><figcaption>Cabinet de psychologue</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-3.jpg" data-cap="Vue du couloir" aria-label="Agrandir : Vue du couloir"><img src="img/hamlich-3.jpg" width="596" height="800" alt="Vue du couloir" loading="lazy" decoding="async"></button><figcaption>Vue du couloir</figcaption></figure></div>
 </div></article></div></section>
-<section class="chapter" id="design"><div class="wrap"><header class="ch-head"><h2>Design d’espace</h2><p>Restaurant, bar, centre paramédical et studios : des intérieurs pensés par la couleur.</p><ul class="index" aria-label="Projets : Design d’espace"><li><a href="#grille">Grille-grille</a></li><li><a href="#stalingrad">Stalingrad</a></li><li><a href="#erlon">Erlon</a></li><li><a href="#le35">Le 35</a></li></ul></header><article class="project" id="grille">
+<section class="chapter" id="design"><div class="wrap"><header class="ch-head"><div><h2>Design d’espace</h2><p>Restaurant, bar, centre paramédical et studios : des intérieurs pensés par la couleur.</p><ul class="index" aria-label="Projets : Design d’espace"><li><a href="#grille">Grille-grille</a></li><li><a href="#stalingrad">Stalingrad</a></li><li><a href="#erlon">Erlon</a></li><li><a href="#le35">Le 35</a></li></ul></div><img class="ch-picto" src="img/picto-crayon.png" width="700" height="555" alt=""></header><article class="project" id="grille">
 <div class="p-text">
 <h3>Grille-grille</h3>
 <p class="gloss">le restaurant de grillades</p>
@@ -519,7 +539,7 @@ dialog.lb::backdrop{background:var(--paper)}
   </div>
 </section>
 </main>
-<footer class="foot"><div class="wrap"><span>© ECHT · Elodie Adam, architecte HMONP inscrite à l’Ordre</span><span>Images et plans : ECHT</span></div></footer>
+<footer class="foot"><div class="wrap"><span>© ECHT · Elodie Adam, architecte HMONP inscrite à l’Ordre</span><span>879 679 959 RCS Reims · CNOA S21218 · SARL au capital social de 100 €</span></div></footer>
 
 <dialog class="lb" id="lb" aria-label="Image agrandie">
   <div class="lb-in">
