@@ -481,7 +481,7 @@ dialog.lb::backdrop{background:var(--paper)}
   <div class="wrap">
     <h2>Contact</h2>
     <div class="lines">
-      <div class="row"><span class="mail" id="mail">e.adam@echt-architecture.fr</span><button type="button" id="copy">Copier l’adresse</button></div>
+      <div class="row"><span class="mail" id="mail">e.adam@echt-architecture.fr</span></div>
       <p class="more" style="margin:0">ECHT, Reims · <a class="insta" href="https://www.instagram.com/echt_architecture/" target="_blank" rel="noopener"><img src="img/logo-instagram.png" width="26" height="26" alt=""><span>Instagram @echt_architecture</span></a> · <a class="insta" href="https://www.linkedin.com/in/elodie-adam-echt/" target="_blank" rel="noopener"><img src="img/logo-linkedin.png" width="26" height="26" alt=""><span>LinkedIn Elodie Adam</span></a></p>
     </div>
   </div>
@@ -510,11 +510,6 @@ dialog.lb::backdrop{background:var(--paper)}
   document.getElementById('lb-next').addEventListener('click',function(){show(cur+1);});
   lb.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
   document.querySelector('.lb-img').addEventListener('click',function(e){if(e.target!==img)close();});
-  var b=document.getElementById('copy'),m=document.getElementById('mail');
-  b.addEventListener('click',function(){
-    function sel(){var r=document.createRange();r.selectNodeContents(m);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Adresse sélectionnée';}
-    try{navigator.clipboard.writeText(m.textContent).then(function(){b.textContent='Adresse copiée';},sel);}catch(e){sel();}
-  });
 })();
 </script>
 </body>
