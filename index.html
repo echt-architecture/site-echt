@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ECHT · Elodie Adam, architecte HMONP à Reims et en Alsace</title>
-<meta name="description" content="ECHT, agence d’architecture d’Elodie Adam, architecte HMONP. Maisons neuves, rénovations et design d’espace à Reims, en Champagne et en Alsace.">
+<title>ECHT · Elodie Adam, architecte et architecte d’intérieur, Reims et Alsace</title>
+<meta name="description" content="ECHT, agence d’architecture d’Elodie Adam, architecte HMONP et architecte d’intérieur. Maisons neuves, rénovations et design d’espace à Reims, en Champagne et en Alsace.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ECHT · Elodie Adam, architecte HMONP à Reims et en Alsace">
-<meta property="og:description" content="ECHT, agence d’architecture d’Elodie Adam, architecte HMONP. Maisons neuves, rénovations et design d’espace à Reims, en Champagne et en Alsace.">
+<meta property="og:title" content="ECHT · Elodie Adam, architecte et architecte d’intérieur, Reims et Alsace">
+<meta property="og:description" content="ECHT, agence d’architecture d’Elodie Adam, architecte HMONP et architecte d’intérieur. Maisons neuves, rénovations et design d’espace à Reims, en Champagne et en Alsace.">
 <meta property="og:image" content="img/p40-1.jpg">
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" type="image/png" href="img/favicon.png">
@@ -152,6 +152,34 @@ a{color:inherit}
 .fig.bleed figcaption{padding-left:var(--gut);padding-right:var(--gut-r);max-width:1320px;margin-inline:auto}
 main{overflow-x:clip}
 
+/* Travailler ensemble */
+.m-block{padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.ch-head + .m-block{border-top:1px solid var(--line)}
+.m-title{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,2.8vw,2.3rem);letter-spacing:-.02em;line-height:1.05}
+.m-intro{margin:.7rem 0 0;max-width:56ch;color:var(--soft)}
+.m-steps{margin-top:clamp(20px,3vw,36px);border-top:1px solid var(--ink)}
+.m-step{display:grid;grid-template-columns:5rem minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding-block:clamp(18px,2.4vw,28px);border-bottom:1px solid var(--line);align-items:start}
+.m-num{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,3vw,2.4rem);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.m-txt{min-width:0}
+.m-step h4,.m-card h4,.m-deco h4{margin:0 0 .4rem;font-family:var(--display);font-weight:800;font-size:1.2rem;letter-spacing:-.01em;line-height:1.2}
+.m-txt p{margin:0;font-size:.98rem}
+.m-txt .m-meta{margin-top:.55rem;font-size:.8rem;letter-spacing:.06em;color:var(--soft)}
+.m-deliv{min-width:0;background:var(--rose);padding:14px 18px}
+.m-deliv span,.m-k{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-bottom:.5rem}
+.m-deliv ul,.m-card ul{margin:0;padding-left:1.1em;font-size:.92rem;display:grid;gap:.25rem}
+.m-cards{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:clamp(20px,3vw,32px)}
+.m-cards.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.m-cards.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.m-card{background:var(--paper);padding:20px 22px;min-width:0}
+.m-card p{margin:0;font-size:.92rem;color:var(--soft)}
+.m-deco{margin-top:clamp(20px,3vw,32px);padding:22px 24px;border:2px solid var(--ink)}
+.m-deco p{margin:0;max-width:72ch;font-size:.98rem}
+.m-cta{margin:0;padding-block:clamp(28px,4vw,48px) clamp(48px,6vw,80px);font-family:var(--display);font-weight:500;font-size:clamp(1.2rem,2.2vw,1.6rem);line-height:1.3;max-width:40ch}
+.m-cta a{text-underline-offset:.15em}
+@media (max-width:900px){.m-cards.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.m-step{grid-template-columns:3rem minmax(0,1fr)}.m-deliv{grid-column:2}.m-cards.n3{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.m-cards.n4{grid-template-columns:minmax(0,1fr)}}
+
 /* Parcours */
 .about .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);padding-block:clamp(40px,6vw,88px)}
 .about h2,.contact h2{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1;letter-spacing:-.025em}
@@ -221,6 +249,7 @@ dialog.lb::backdrop{background:var(--paper)}
       <a href="#constructions">Constructions</a>
       <a href="#renovations">Rénovations</a>
       <a href="#design">Design d’espace</a>
+      <a href="#travailler-ensemble">Travailler ensemble</a>
       <a href="#a-propos">Echt ?</a>
       <a href="#parcours">Parcours</a>
       <a href="#contact">Contact</a>
@@ -235,7 +264,7 @@ dialog.lb::backdrop{background:var(--paper)}
     <div class="intro-text">
       <p class="intro-word">ECHT</p>
       <p class="hook">Une architecture authentique, avec ce qu’il faut d’audace.</p>
-      <p class="who">Elodie Adam, architecte HMONP · Champagne, Alsace et ailleurs</p>
+      <p class="who">Elodie Adam, architecte HMONP et architecte d’intérieur · Champagne, Alsace et ailleurs</p>
     </div>
   </div>
 </section>
@@ -462,6 +491,45 @@ dialog.lb::backdrop{background:var(--paper)}
 <figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p61-1.jpg" data-cap="Lot 1 : tons chromatiques, bleu et orange (vue projetée)" aria-label="Agrandir : Lot 1 : tons chromatiques, bleu et orange (vue projetée)"><img src="img/p61-1.jpg" width="1800" height="1005" alt="Lot 1 : tons chromatiques, bleu et orange (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Lot 1 : tons chromatiques, bleu et orange (vue projetée)</figcaption></figure>
 <div class="grid even n1" style="--ar:1.3393"><figure class="fig vue "><button type="button" class="zoom" data-src="img/p62-1.jpg" data-cap="Lot 2 : ambiance douce, cocooning (vue projetée)" aria-label="Agrandir : Lot 2 : ambiance douce, cocooning (vue projetée)"><img src="img/p62-1.jpg" width="1200" height="896" alt="Lot 2 : ambiance douce, cocooning (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Lot 2 : ambiance douce, cocooning (vue projetée)</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/p62-2.jpg" data-cap="Lot 3 : ambiance feutrée, monochrome (vue projetée)" aria-label="Agrandir : Lot 3 : ambiance feutrée, monochrome (vue projetée)"><img src="img/p62-2.jpg" width="1152" height="864" alt="Lot 3 : ambiance feutrée, monochrome (vue projetée)" loading="lazy" decoding="async"></button><figcaption>Lot 3 : ambiance feutrée, monochrome (vue projetée)</figcaption></figure></div>
 </div></article></div></section>
+
+<section class="chapter methode" id="travailler-ensemble">
+  <div class="wrap">
+    <header class="ch-head"><div><h2 class="with-picto"><span>Travailler ensemble</span><img class="h-picto" src="img/picto-equerre.png" width="700" height="423" alt=""></h2><p>Construire, agrandir, rénover, réaménager. Voici comment je vous accompagne, étape par étape.</p></div></header>
+
+    <div class="m-block">
+      <h3 class="m-title">Les étapes d’un projet</h3>
+      <p class="m-intro">Chaque étape se termine par une remise de documents et une réunion. Vous validez avant que je passe à la suivante.</p>
+      <div class="m-steps">
+        <div class="m-step"><div class="m-num">00</div><div class="m-txt"><h4>Visite conseil</h4><p>Un échange, puis une visite du lieu ensemble : ce qu’il permet, ce qu’il interdit, ce qui coûtera cher. Sur un bien que vous n’avez pas encore acheté, c’est la visite avant achat.</p><p class="m-meta">Premier échange gratuit</p></div><div class="m-deliv"><span>Vous recevez</span><ul><li>Un avis sur le potentiel du lieu</li><li>Un compte-rendu écrit</li></ul></div></div>
+        <div class="m-step"><div class="m-num">01</div><div class="m-txt"><h4>Faisabilité et esquisse</h4><p>Vos besoins, les contraintes du terrain, la faisabilité réglementaire et financière. Je vous propose des scénarios, vous choisissez celui que je développe.</p><p class="m-meta">2 réunions</p></div><div class="m-deliv"><span>Vous recevez</span><ul><li>Une notice illustrée</li><li>Le scénario retenu, dessiné</li></ul></div></div>
+        <div class="m-step"><div class="m-num">02</div><div class="m-txt"><h4>Avant-projet et autorisation d’urbanisme</h4><p>Volumes, aspect, matériaux, calendrier, premier budget. Je monte le dossier et suis l’instruction, Bâtiments de France compris.</p><p class="m-meta">Permis de construire ou déclaration préalable · 1 à 3 mois</p></div><div class="m-deliv"><span>Vous recevez</span><ul><li>Plans, coupes, façades et vues 3D</li><li>Estimation des travaux et planning</li><li>Le dossier d’autorisation complet</li></ul></div></div>
+        <div class="m-step"><div class="m-num">03</div><div class="m-txt"><h4>Conception détaillée</h4><p>La phase la plus déterminante : chaque matériau et chaque tracé précisés lot par lot, jusqu’à un dossier prêt à consulter.</p><p class="m-meta">C’est ce dossier qui rendra les offres comparables</p></div><div class="m-deliv"><span>Vous recevez</span><ul><li>Descriptif et décomposition du prix, par lot</li><li>Plans détaillés par lot</li><li>Le planning des travaux</li></ul></div></div>
+        <div class="m-step"><div class="m-num">04</div><div class="m-txt"><h4>Consultation et marchés</h4><p>Consultation des entreprises, comparaison des offres sur le prix et sur la technique, marchés qui fixent délais, paiements et pénalités.</p><p class="m-meta">C’est ici que se sécurise le budget</p></div><div class="m-deliv"><span>Vous recevez</span><ul><li>Le comparatif des offres</li><li>Un rapport d’analyse et ma proposition</li><li>Les marchés prêts à signer</li></ul></div></div>
+        <div class="m-step"><div class="m-num">05</div><div class="m-txt"><h4>Direction du chantier</h4><p>Une réunion par semaine, la vérification de ce qui se construit, les factures des entreprises contrôlées avant paiement.</p><p class="m-meta">Réunion hebdomadaire · compte-rendu à chaque fois</p></div><div class="m-deliv"><span>Vous recevez</span><ul><li>Un compte-rendu après chaque réunion</li><li>Les plans de détail transmis aux entreprises</li><li>Le suivi mensuel des factures</li></ul></div></div>
+        <div class="m-step"><div class="m-num">06</div><div class="m-txt"><h4>Réception des travaux</h4><p>Réception organisée, réserves relevées avec vous et suivies jusqu’à leur levée. C’est l’acte qui déclenche vos garanties.</p><p class="m-meta">Départ de la garantie de parfait achèvement</p></div><div class="m-deliv"><span>Vous recevez</span><ul><li>Les procès-verbaux de réception</li><li>Le suivi des réserves jusqu’à levée</li></ul></div></div>
+      </div>
+    </div>
+
+    <div class="m-block">
+      <h3 class="m-title">Un accompagnement sur mesure</h3>
+      <p class="m-intro">Ces étapes ne se prennent pas forcément toutes. Vous choisissez où l’accompagnement s’arrête.</p>
+      <div class="m-cards n3"><div class="m-card"><span class="m-k">Étapes 01 à 02</span><h4>Jusqu’à l’autorisation d’urbanisme</h4><ul><li>Une autorisation accordée</li><li>Les plans, coupes et façades</li><li>Un ordre de grandeur du budget travaux</li></ul></div><div class="m-card"><span class="m-k">Étapes 01 à 03</span><h4>Jusqu’au dossier de projet</h4><ul><li>Tout ce qui précède</li><li>Un descriptif technique lot par lot</li><li>Le carnet de matières</li><li>Une estimation détaillée et un dossier prêt pour vos devis</li></ul></div><div class="m-card"><span class="m-k">Étapes 01 à 06</span><h4>Jusqu’à la réception des travaux</h4><ul><li>Tout ce qui précède</li><li>Offres comparées, entreprises conseillées, marchés signés</li><li>Un chantier dirigé et un suivi financier</li><li>La réception et les réserves levées</li></ul></div></div>
+      <div class="m-deco">
+        <span class="m-k">Aménagement et décoration</span>
+        <h4>Architecte, et architecte d’intérieur</h4>
+        <p>Le diplôme d’architecte couvre aussi l’intérieur. Je vous accompagne donc sans gros travaux, sur un aménagement ou une décoration : redessiner l’usage d’un lieu, choisir les matières, les couleurs, le mobilier et les luminaires, jusqu’à la liste d’achats. Facturé en honoraires, jamais en commission sur ce que vous achetez.</p>
+      </div>
+    </div>
+
+    <div class="m-block">
+      <h3 class="m-title">Ce que garantit le titre d’architecte</h3>
+      <p class="m-intro">Confier son projet à quelqu’un engage beaucoup. Voici ce qui vous protège.</p>
+      <div class="m-cards n4"><div class="m-card"><span class="m-k">Le titre</span><h4>Protégé par la loi</h4><p>Diplôme d’État, habilitation, inscription obligatoire à l’Ordre. « Architecte d’intérieur » et « décorateur » ne sont pas des titres protégés : un architecte peut faire les deux, l’inverse n’est pas vrai.</p></div><div class="m-card"><span class="m-k">L’assurance</span><h4>Obligatoire, calculée sur vos travaux</h4><p>Chaque projet est déclaré à mon assureur, et la prime se calcule sur la taille de l’opération.</p></div><div class="m-card"><span class="m-k">La déontologie</span><h4>Aucune commission</h4><p>Ni des entreprises que je recommande, ni des fournisseurs, ni sur le mobilier. Vous payez un conseil qui n’a pas d’autre intérêt que le vôtre.</p></div><div class="m-card"><span class="m-k">Le recours</span><h4>Un ordre professionnel</h4><p>En cas de désaccord, le conseil régional de l’Ordre peut être saisi. Un recours que vous n’avez pas face à une profession non réglementée.</p></div></div>
+    </div>
+
+    <p class="m-cta">Un lieu à transformer, une idée encore floue, un plan dessiné sur un coin de table : le premier échange est gratuit. <a href="#contact">Écrivez-moi</a>.</p>
+  </div>
+</section>
 
 <section class="chapter propos" id="a-propos">
   <div class="wrap">
