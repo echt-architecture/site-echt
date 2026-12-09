@@ -77,15 +77,16 @@ a{color:inherit}
 .side-picto{display:block;height:clamp(70px,8vw,110px);width:auto;margin-bottom:clamp(20px,3vw,36px)}
 .intro .intro-text .gloss{margin-top:0}
 .intro-text{min-width:0}
-.ch-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,4vw,64px);align-items:end}
+.ch-head{display:block}
 .ch-head > div{min-width:0}
-.ch-picto{height:clamp(110px,18vw,240px);width:auto;display:block}
+.with-picto{display:flex;flex-wrap:wrap;align-items:center;column-gap:.3em;row-gap:.15em}
+.with-picto span{min-width:0}
+.h-picto{display:block;height:.74em;width:auto;flex:none}
 @media (max-width:860px){
   .intro .wrap,.ch-head{grid-template-columns:minmax(0,1fr)}
   .intro-mark img{width:min(60vw,260px)}
   .intro .wrap{justify-items:center;text-align:center}
   .intro .hook{margin-inline:auto}
-  .ch-picto{height:clamp(90px,26vw,140px);order:-1}
 }
 
 /* Chapitres */
@@ -237,7 +238,7 @@ dialog.lb::backdrop{background:var(--paper)}
   </div>
 </section>
 
-<section class="chapter" id="constructions"><div class="wrap"><header class="ch-head"><div><h2>Constructions</h2><p>Construire du neuf qui s’installe comme s’il avait toujours été là.</p><ul class="index" aria-label="Projets : Constructions"><li><a href="#vimort">Le Vimort</a></li><li><a href="#langhus">s Langhüs</a></li><li><a href="#fachwerk">s Fachwerk</a></li><li><a href="#eck">s Eck</a></li><li><a href="#pente">Courcelles</a></li><li><a href="#zwilling">Zwilling</a></li><li><a href="#puisieulx">Puisieulx</a></li><li><a href="#heu">Heu</a></li><li><a href="#schopf">d’Schopf</a></li><li><a href="#hamf">Hàmf</a></li><li><a href="#acy">Acy-Romance</a></li><li><a href="#malle">La Malle</a></li></ul></div><img class="ch-picto" src="img/picto-maison.png" width="557" height="700" alt=""></header><article class="project" id="vimort">
+<section class="chapter" id="constructions"><div class="wrap"><header class="ch-head"><div><h2 class="with-picto"><span>Constructions</span><img class="h-picto" src="img/picto-maison.png" width="557" height="700" alt=""></h2><p>Construire du neuf qui s’installe comme s’il avait toujours été là.</p><ul class="index" aria-label="Projets : Constructions"><li><a href="#vimort">Le Vimort</a></li><li><a href="#langhus">s Langhüs</a></li><li><a href="#fachwerk">s Fachwerk</a></li><li><a href="#eck">s Eck</a></li><li><a href="#pente">Courcelles</a></li><li><a href="#zwilling">Zwilling</a></li><li><a href="#puisieulx">Puisieulx</a></li><li><a href="#heu">Heu</a></li><li><a href="#schopf">d’Schopf</a></li><li><a href="#hamf">Hàmf</a></li><li><a href="#acy">Acy-Romance</a></li><li><a href="#malle">La Malle</a></li></ul></div></header><article class="project" id="vimort">
 <div class="p-text">
 <h3>Le Vimort</h3>
 <p class="gloss">le hameau</p>
@@ -373,7 +374,7 @@ dialog.lb::backdrop{background:var(--paper)}
 </div><div class="p-media">
 <figure class="fig vue lead"><button type="button" class="zoom" data-src="img/p44-1.jpg" data-cap="Vue projetée depuis la rue de la Malle sur les cellules arrière" aria-label="Agrandir : Vue projetée depuis la rue de la Malle sur les cellules arrière"><img src="img/p44-1.jpg" width="1800" height="1005" alt="Vue projetée depuis la rue de la Malle sur les cellules arrière" loading="lazy" decoding="async"></button><figcaption>Vue projetée depuis la rue de la Malle sur les cellules arrière</figcaption></figure>
 </div></article></div></section>
-<section class="chapter" id="renovations"><div class="wrap"><header class="ch-head"><div><h2>Rénovations</h2><p>Écouter l’histoire d’un lieu, s’y adapter, puis lui écrire une suite.</p><ul class="index" aria-label="Projets : Rénovations"><li><a href="#thiers">Thiers</a></li><li><a href="#amor">Amor</a></li><li><a href="#alger">Alger</a></li><li><a href="#ares">Ares</a></li><li><a href="#hamlich">Hämlich</a></li></ul></div><img class="ch-picto" src="img/picto-echelle.png" width="504" height="700" alt=""></header><article class="project" id="thiers">
+<section class="chapter" id="renovations"><div class="wrap"><header class="ch-head"><div><h2 class="with-picto"><span>Rénovations</span><img class="h-picto" src="img/picto-echelle.png" width="504" height="700" alt=""></h2><p>Écouter l’histoire d’un lieu, s’y adapter, puis lui écrire une suite.</p><ul class="index" aria-label="Projets : Rénovations"><li><a href="#thiers">Thiers</a></li><li><a href="#amor">Amor</a></li><li><a href="#alger">Alger</a></li><li><a href="#ares">Ares</a></li><li><a href="#hamlich">Hämlich</a></li></ul></div></header><article class="project" id="thiers">
 <div class="p-text">
 <h3>Thiers</h3>
 <p class="gloss">six logements</p>
@@ -422,7 +423,7 @@ dialog.lb::backdrop{background:var(--paper)}
 </div><div class="p-media">
 <div class="grid even n2" style="--ar:0.7450"><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-4.jpg" data-cap="Vue sur la salle d’attente" aria-label="Agrandir : Vue sur la salle d’attente"><img src="img/hamlich-4.jpg" width="596" height="800" alt="Vue sur la salle d’attente" loading="lazy" decoding="async"></button><figcaption>Vue sur la salle d’attente</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-1.jpg" data-cap="Cabinet de psychologue" aria-label="Agrandir : Cabinet de psychologue"><img src="img/hamlich-1.jpg" width="597" height="800" alt="Cabinet de psychologue" loading="lazy" decoding="async"></button><figcaption>Cabinet de psychologue</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-2.jpg" data-cap="Cabinet de psychologue" aria-label="Agrandir : Cabinet de psychologue"><img src="img/hamlich-2.jpg" width="596" height="800" alt="Cabinet de psychologue" loading="lazy" decoding="async"></button><figcaption>Cabinet de psychologue</figcaption></figure><figure class="fig vue "><button type="button" class="zoom" data-src="img/hamlich-3.jpg" data-cap="Vue du couloir" aria-label="Agrandir : Vue du couloir"><img src="img/hamlich-3.jpg" width="596" height="800" alt="Vue du couloir" loading="lazy" decoding="async"></button><figcaption>Vue du couloir</figcaption></figure></div>
 </div></article></div></section>
-<section class="chapter" id="design"><div class="wrap"><header class="ch-head"><div><h2>Design d’espace</h2><p>Restaurant, bar, centre paramédical et studios : des intérieurs pensés par la couleur.</p><ul class="index" aria-label="Projets : Design d’espace"><li><a href="#grille">Grille-grille</a></li><li><a href="#stalingrad">Stalingrad</a></li><li><a href="#erlon">Erlon</a></li><li><a href="#le35">Le 35</a></li></ul></div><img class="ch-picto" src="img/picto-crayon.png" width="700" height="555" alt=""></header><article class="project" id="grille">
+<section class="chapter" id="design"><div class="wrap"><header class="ch-head"><div><h2 class="with-picto"><span>Design d’espace</span><img class="h-picto" src="img/picto-crayon.png" width="700" height="555" alt=""></h2><p>Restaurant, bar, centre paramédical et studios : des intérieurs pensés par la couleur.</p><ul class="index" aria-label="Projets : Design d’espace"><li><a href="#grille">Grille-grille</a></li><li><a href="#stalingrad">Stalingrad</a></li><li><a href="#erlon">Erlon</a></li><li><a href="#le35">Le 35</a></li></ul></div></header><article class="project" id="grille">
 <div class="p-text">
 <h3>Grille-grille</h3>
 <p class="gloss">le restaurant de grillades</p>
@@ -461,8 +462,7 @@ dialog.lb::backdrop{background:var(--paper)}
 <section class="chapter propos" id="a-propos">
   <div class="wrap">
     <div class="side">
-      <img class="side-picto" src="img/picto-brique.png" width="700" height="481" alt="">
-      <h2>Echt ?</h2>
+      <h2 class="with-picto"><span>Echt ?</span><img class="h-picto" src="img/picto-brique.png" width="700" height="481" alt=""></h2>
       <p class="big">ECHT est un mot qui signifie « authentique » en allemand et en alsacien.</p>
       <p>J’avais envie que le nom de mon entreprise fasse référence à mes origines familiales de l’Est de la France tout en signifiant une valeur essentielle à mes yeux : l’authenticité. L’authenticité dans la relation au client mais également dans les solutions proposées.</p>
     </div>
@@ -490,8 +490,7 @@ dialog.lb::backdrop{background:var(--paper)}
 <section class="chapter about" id="parcours">
   <div class="wrap">
     <div class="side">
-      <img class="side-picto" src="img/picto-escalier.png" width="679" height="700" alt="">
-      <h2>Parcours</h2>
+      <h2 class="with-picto"><span>Parcours</span><img class="h-picto" src="img/picto-escalier.png" width="679" height="700" alt=""></h2>
       <p>Huit ans en agence, à Strasbourg puis à Reims, sur des logements collectifs, des équipements publics et des concours, avant de créer ECHT.</p>
       <ul>
         <li><b>2012</b><span>Diplôme d’État d’architecte, ENSA Nancy</span></li>
