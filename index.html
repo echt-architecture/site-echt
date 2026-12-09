@@ -25,7 +25,7 @@
   --line:#e3dfd6;
   --tint:#f5f3ee;
   --oxide:#17140f;
-  --rose:#d2dc3a;
+  --rose:#a9c026;
   --display:"Bricolage Grotesque","Arial Black","Helvetica Neue",Arial,sans-serif;
   --text:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
   --gut:max(20px, env(safe-area-inset-left, 0px));
@@ -84,7 +84,8 @@ a{color:inherit}
 .with-picto{display:flex;flex-wrap:wrap;align-items:center;column-gap:.55em;row-gap:.15em}
 .with-picto span{min-width:0}
 .h-picto{display:block;height:.74em;width:auto;flex:none}
-@media (min-width:1000px){.methode .ch-head .with-picto{flex-wrap:nowrap;column-gap:.3em}.methode .ch-head .h-picto{height:.45em;align-self:flex-end;margin-bottom:.14em}}
+.picto-inline .nw{white-space:nowrap}
+.picto-inline .h-picto{display:inline-block;height:.45em;width:auto;margin-left:.3em;vertical-align:baseline}
 @media (max-width:860px){
   .intro .wrap,.ch-head{grid-template-columns:minmax(0,1fr)}
   .intro-mark img{width:min(60vw,260px)}
@@ -496,7 +497,7 @@ dialog.lb::backdrop{background:var(--paper)}
 
 <section class="chapter methode" id="travailler-ensemble">
   <div class="wrap">
-    <header class="ch-head"><div><h2 class="with-picto"><span>Travailler ensemble</span><img class="h-picto" src="img/picto-equerre.png" width="700" height="423" alt=""></h2><p>Construire, agrandir, rénover, réaménager. Voici comment je vous accompagne, étape par étape.</p></div></header>
+    <header class="ch-head"><div><h2 class="picto-inline">Travailler <span class="nw">ensemble<img class="h-picto" src="img/picto-equerre.png" width="700" height="423" alt=""></span></h2><p>Construire, agrandir, rénover, réaménager. Voici comment je vous accompagne, étape par étape.</p></div></header>
 
     <div class="m-block">
       <h3 class="m-title">Les étapes d’un projet</h3>
